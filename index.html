@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canvas LMS · La Concordia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="barra-superior">
+  <div class="marca">
+    <div class="marca-icono">C</div>
+    <div class="marca-texto">
+      <div class="linea1">Canvas LMS · TICS - Inicio</div>
+      <div class="linea2">UTLVTE Esmeraldas · Sede La Concordia</div>
+    </div>
+  </div>
+  <nav class="pestanas">
+    <button class="boton-pestana activo" data-view="inicio"><a href="./index.html">Inicio</a></button>
+    <button class="boton-pestana" data-view="estudiantes"><a href="./index2.html">Estudiantes</a></button>
+    <button class="boton-pestana" data-view="asistencia"><a href="./index3.html">Asistencia</a></button>
+  </nav>
+</div>
+
+<!-- ============ VISTA: INICIO ============ -->
+<section class="vista activo" id="view-inicio">
+  <div class="contenedor">
+    <div class="portada">
+      <div>
+        <span class="etiqueta-superior"><span class="punto"></span> Plataforma de gestión del aprendizaje</span>
+        <h1>Canvas <span>LMS</span></h1>
+        <p class="introduccion">Este sistema digital permite registrar, consultar y organizar la asistencia de los estudiantes de forma rápida y ordenada. También facilita el seguimiento de cada clase y mejora la experiencia del docente y del curso.</p>
+        <div class="portada-meta">
+          <div class="meta-dato"><b>Carrera</b> Tecnologías de la Información</div>
+          <div class="meta-dato"><a href="https://utelvt.edu.ec/concordia/" target="_blank">Universidad Luis Vargas Torres de Esmeraldas <b>Sede</b> La Concordia</a></div>
+        </div>
+      </div>
+      <div class="portada-tarjeta">
+        <h3>Del registro manual a la asistencia digital</h3>
+        <div class="flujo">
+          <div class="flujo-paso"><div class="flujo-numero">1</div><p><b>Registro manual:</b> la asistencia se llevaba en papel o de manera dispersa, lo que generaba retrasos y errores.</p></div>
+          <div class="flujo-paso"><div class="flujo-numero">2</div><p><b>Solución:</b> el sistema centraliza el control de asistencia con escaneo QR y registro automático en una sola plataforma.</p></div>
+          <div class="flujo-paso"><div class="flujo-numero">3</div><p><b>Resultado:</b> mayor rapidez, orden y control del curso desde cualquier dispositivo.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="seccion-encabezado">
+      <div class="antetitulo">Objetivo</div>
+      <h2>Qué busca este sistema</h2>
+    </div>
+    <div class="cuadricula-2">
+      <div class="tarjeta problema">
+        <h3>En el aula, el docente necesita:</h3>
+        <ul>
+          <li>Registrar la asistencia de manera rápida.</li>
+          <li>Evitar errores en los reportes manuales.</li>
+          <li>Consultar el estado de cada estudiante.</li>
+          <li>Mantener un historial por fecha y curso.</li>
+          <li>Organizar mejor las clases y los registros.</li>
+        </ul>
+      </div>
+      <div class="tarjeta solucion">
+        <h3>El sistema permite:</h3>
+        <ul>
+          <li>Registrar asistencia en tiempo real.</li>
+          <li>Usar escaneo QR para agilizar el proceso.</li>
+          <li>Consultar los registros desde cualquier dispositivo.</li>
+          <li>Guardar la información por fecha y curso.</li>
+          <li>Reducir el tiempo de organización del docente.</li>
+          <li>Mejorar la trazabilidad del control de clases.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ejemplo">
+      <span class="etiqueta">Ejemplo práctico</span>
+      <p>Un docente del curso de Tecnologías de la Información necesitaba llevar la asistencia de manera manual y perdía tiempo al final de cada clase. Después de implementar este sistema, pudo registrar la asistencia de forma más ágil y con mayor orden.</p>
+      <div class="ejemplo-resultados">
+        <div class="resultado-item">✓ Registró la asistencia más rápido</div>
+        <div class="resultado-item">✓ Redució errores en los reportes</div>
+        <div class="resultado-item">✓ Mejoró la organización del curso</div>
+      </div>
+    </div>
+
+    <div class="seccion-encabezado">
+      <div class="antetitulo">Beneficios</div>
+      <h2>Resultados esperados</h2>
+    </div>
+    <div class="cuadricula-2">
+      <div class="tarjeta beneficio">
+        <h3>Beneficios para docentes y estudiantes</h3>
+        <ul>
+          <li>Mayor organización en cada clase.</li>
+          <li>Registro más ágil y confiable.</li>
+          <li>Mejor control del cumplimiento de asistencia.</li>
+          <li>Acceso rápido a la información del curso.</li>
+          <li>Menos tiempo perdido en tareas manuales.</li>
+          <li>Mejor seguimiento académico general.</li>
+        </ul>
+      </div>
+      <div class="tarjeta resultado">
+        <h3>Resultados esperados</h3>
+        <ul>
+          <li>Menor tiempo en el proceso de asistencia.</li>
+          <li>Mayor precisión en los registros.</li>
+          <li>Mejor organización de las clases.</li>
+          <li>Mejor seguimiento del curso y de los estudiantes.</li>
+          <li>Mayor satisfacción con la gestión del aula.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="conclusion">
+      <span class="antetitulo">Resumen</span>
+      <p>Canvas LMS constituye una solución práctica para acompañar el trabajo del docente, ya que organiza la información del curso, mejora el control de clases y facilita la gestión del seguimiento académico diario.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISTA: ESTUDIANTES ============ -->
+<section class="vista" id="view-estudiantes">
+  <div class="contenedor">
+    <div class="estudiantes-encabezado">
+      <div>
+        <div class="seccion-encabezado" style="margin:0 0 4px;">
+          <div class="antetitulo">Nómina del curso</div>
+          <h2>Estudiantes · Tecnologías de la Información</h2>
+        </div>
+        <span class="curso-etiqueta">26 estudiantes registrados · Sede La Concordia</span>
+      </div>
+      <div class="buscador">
+        🔍 <input id="stuSearch" placeholder="Buscar por nombre o código…">
+      </div>
+    </div>
+    <div class="estudiantes-cuadricula" id="stuGrid"></div>
+  </div>
+</section>
+
+<!-- ============ VISTA: ASISTENCIA ============ -->
+<section class="vista" id="view-asistencia">
+  <div class="contenedor">
+    <div class="seccion-encabezado" style="margin-top:0;">
+      <div class="antetitulo">Control de clase</div>
+      <h2>Registro de asistencia</h2>
+    </div>
+
+    <div class="asistencia-barra">
+      <div class="campo">
+        <label>Fecha de la sesión</label>
+        <input type="date" id="attDate">
+      </div>
+      <div class="campo">
+        <label>Materia</label>
+        <select id="attSubject"></select>
+      </div>
+      <div class="campo">
+        <label>Docente</label>
+        <input type="text" id="attTeacher" readonly>
+      </div>
+      <div class="contadores" id="counters"></div>
+    </div>
+
+    <div class="escaneo-contenedor">
+      <div>
+        <div id="reader"></div>
+      </div>
+      <div class="escaneo-texto">
+        <span class="antetitulo">Escáner QR</span>
+        <h3>Escanea el carné del estudiante</h3>
+        <p>Cada estudiante tiene un código QR único (pestaña «Estudiantes»). Al escanearlo con la cámara, su asistencia se marca automáticamente como <b>presente</b> con la hora exacta.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="boton boton-acento" id="btnStartScan">▶ Iniciar cámara</button>
+          <button class="boton boton-fantasma" id="btnSwitchCam" style="display:none;">🔄 Cambiar cámara</button>
+          <button class="boton boton-fantasma" id="btnStopScan" style="display:none;">■ Detener</button>
+        </div>
+        <div id="scanFeedback"></div>
+      </div>
+    </div>
+
+    <div class="tabla-barra">
+      <h3 style="margin:0;font-size:16px;">Lista de la sesión</h3>
+      <button class="boton boton-fantasma boton-pequeno" id="btnExport">⭳ Descargar CSV</button>
+    </div>
+    <div class="tabla-asistencia">
+      <div class="tabla-asistencia-head">
+        <div>Estudiante</div>
+        <div>Código</div>
+        <div>Estado</div>
+        <div>Hora</div>
+        <div>Marcar</div>
+      </div>
+      <div id="attBody" class="tabla-asistencia-body"></div>
+    </div>
+
+    <footer class="nota">
+      Los registros de asistencia se guardan por fecha y son visibles para cualquier persona que abra este mismo enlace (almacenamiento compartido del curso). El escaneo por cámara requiere permitir el acceso a la cámara del dispositivo.
+    </footer>
+  </div>
+</section>
+
+<!-- ============ MODAL CARNÉ QR ============ -->
+<div class="superposicion" id="qrOverlay">
+  <div class="carnet">
+    <button class="cerrar-x" id="closeCarnet">✕</button>
+    <div class="carnet-superior">
+      <div class="universidad">Universidad Luis Vargas Torres de Esmeraldas</div>
+      <div class="sede">Sede La Concordia · Tecnologías de la Información</div>
+    </div>
+    <div class="carnet-cuerpo">
+      <div class="caja-qr" id="qrCanvasHolder"></div>
+      <div class="nombre" id="carnetName">—</div>
+      <div class="codigo" id="carnetCode">—</div>
+      <div class="carrera">Carné digital de asistencia</div>
+    </div>
+    <div class="carnet-acciones">
+      <button class="boton boton-primario boton-bloque" id="btnDownloadQr">Descargar carné</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cargar librería 3D Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="./script.js"></script>
+</body>
+</html>

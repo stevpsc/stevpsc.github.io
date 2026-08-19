@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Asistencia TIC · La Concordia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="barra-superior">
+  <div class="marca">
+    <div class="marca-icono">C</div>
+    <div class="marca-texto">
+      <div class="linea1">Canvas LMS · TICS - Asistencia</div>
+      <div class="linea2">UTLVTE Esmeraldas · Sede La Concordia</div>
+    </div>
+  </div>
+  <nav class="pestanas">
+    <button class="boton-pestana" data-view="inicio"><a href="./index.html">Inicio</a></button>
+    <button class="boton-pestana" data-view="estudiantes"><a href="./index2.html">Estudiantes</a></button>
+    <button class="boton-pestana activo" data-view="asistencia"><a href="./index3.html">Asistencia</a></button>
+  </nav>
+</div>
+
+<!-- ============ VISTA: ASISTENCIA ============ -->
+<section class="vista activo" id="view-asistencia">
+  <div class="contenedor">
+    <div class="seccion-encabezado" style="margin-top:0;">
+      <div class="antetitulo">Control de clase</div>
+      <h2>Registro de asistencia</h2>
+    </div>
+
+    <div class="asistencia-barra">
+      <div class="campo">
+        <label>Fecha de la sesión</label>
+        <input type="date" id="attDate">
+      </div>
+      <div class="campo">
+        <label>Materia</label>
+        <select id="attSubject"></select>
+      </div>
+      <div class="campo">
+        <label>Docente</label>
+        <input type="text" id="attTeacher" readonly>
+      </div>
+      <div class="contadores" id="counters"></div>
+    </div>
+
+    <div class="escaneo-contenedor">
+      <div>
+        <div id="reader"></div>
+      </div>
+      <div class="escaneo-texto">
+        <span class="antetitulo">Escáner QR</span>
+        <h3>Escanea el carné del estudiante</h3>
+        <p>Cada estudiante tiene un código QR único (pestaña «Estudiantes»). Al escanearlo con la cámara, su asistencia se marca automáticamente como <b>presente</b> con la hora exacta.</p>
+        <div class="escaneo-botones">
+          <button class="boton boton-acento" id="btnStartScan">▶ Iniciar cámara</button>
+          <button class="boton boton-fantasma" id="btnSwitchCam" style="display:none;">🔄 Cambiar cámara</button>
+          <button class="boton boton-fantasma" id="btnStopScan" style="display:none;">■ Detener</button>
+        </div>
+        <div id="scanFeedback"></div>
+      </div>
+    </div>
+
+    <div class="tabla-barra">
+      <h3 style="margin:0;font-size:16px;">Lista de la sesión</h3>
+      <button class="boton boton-fantasma boton-pequeno" id="btnExport">⭳ Descargar CSV</button>
+    </div>
+    <div class="tabla-asistencia">
+      <div class="tabla-asistencia-head">
+        <div>Estudiante</div>
+        <div>Código</div>
+        <div>Estado</div>
+        <div>Hora</div>
+        <div>Marcar</div>
+      </div>
+      <div id="attBody" class="tabla-asistencia-body"></div>
+    </div>
+
+    <footer class="nota">
+      Los registros de asistencia se guardan por fecha y son visibles para cualquier persona que abra este mismo enlace (almacenamiento compartido del curso). El escaneo por cámara requiere permitir el acceso a la cámara del dispositivo.
+    </footer>
+  </div>
+</section>
+
+<!-- Cargar librería 3D Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

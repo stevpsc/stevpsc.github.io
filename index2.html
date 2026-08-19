@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Asistencia TIC · Estudiantes · La Concordia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="barra-superior">
+  <div class="marca">
+    <div class="marca-icono">C</div>
+    <div class="marca-texto">
+      <div class="linea1">Canvas LMS · TICS - Estudiantes</div>
+      <div class="linea2">UTLVTE Esmeraldas · Sede La Concordia</div>
+    </div>
+  </div>
+  <nav class="pestanas">
+    <button class="boton-pestana" data-view="inicio"><a href="./index.html">Inicio</a></button>
+    <button class="boton-pestana activo" data-view="estudiantes"><a href="./index2.html">Estudiantes</a></button>
+    <button class="boton-pestana" data-view="asistencia"><a href="./index3.html">Asistencia</a></button>
+  </nav>
+</div>
+
+<!-- ============ VISTA: ESTUDIANTES ============ -->
+<section class="vista activo" id="view-estudiantes">
+  <div class="contenedor">
+    <div class="estudiantes-encabezado">
+      <div>
+        <div class="seccion-encabezado" style="margin:0 0 4px;">
+          <div class="antetitulo">Nómina del curso</div>
+          <h2>Estudiantes · Tecnologías de la Información</h2>
+        </div>
+        <span class="curso-etiqueta">26 estudiantes registrados · Sede La Concordia</span>
+      </div>
+      <div class="buscador">
+        🔍 <input id="stuSearch" placeholder="Buscar por nombre o código…">
+      </div>
+    </div>
+    <div class="estudiantes-cuadricula" id="stuGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CARNÉ QR MODAL ============ -->
+<div class="superposicion" id="qrOverlay">
+  <div class="carnet">
+    <div class="carnet-superior">
+      <div class="universidad">Universidad Luis Vargas Torres</div>
+      <div class="sede">Sede La Concordia</div>
+    </div>
+    <div class="carnet-cuerpo">
+      <div class="caja-qr" id="qrCanvasHolder"></div>
+      <div class="nombre" id="carnetName">Nombre</div>
+      <div class="codigo" id="carnetCode">TIC-LC-00</div>
+      <div class="carrera">Tecnologías de la Información</div>
+    </div>
+    <div class="carnet-acciones">
+      <button id="btnDownloadQr" class="boton boton-primario boton-bloque">Descargar QR</button>
+    </div>
+    <button id="closeCarnet" class="cerrar-x">✕</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="./script.js"></script>
+</body>
+</html>
